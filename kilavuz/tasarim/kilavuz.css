@@ -5,6 +5,7 @@
 --line: #e4e1d9;
 --paper: #faf9f6;
 --green: #526b5b;
+--blue: #466c91;
 }
 * {
 box-sizing: border-box;
@@ -314,6 +315,9 @@ font-size: 13px;
 color: var(--muted);
 margin: 0 0 25px;
 }
+.arac-kartlari .card span { text-align: center; padding: 0 6px; }
+.arac-kartlari .card svg { stroke: var(--blue); }
+.arac-kartlari .card:hover { border-color: var(--blue); }
 .workspace {
 display: grid;
 grid-template-columns: 340px 1fr;
@@ -2050,6 +2054,7 @@ color-scheme: dark;
 --line: #404247;
 --red: #e78c8f;
 --green: #91b6a0;
+--blue: #91b5d5;
 --night-surface: #25272a;
 --night-raised: #2d3034;
 --night-hover: #35383d;
@@ -2099,6 +2104,9 @@ box-shadow: 0 6px 15px var(--night-shadow);
 }
 :root[data-theme-mode="night"] .dm .card:hover {
 border-color: var(--green);
+}
+:root[data-theme-mode="night"] .arac-kartlari .card:hover {
+border-color: var(--blue);
 }
 :root[data-theme-mode="night"] .notice {
 background: #302c25;

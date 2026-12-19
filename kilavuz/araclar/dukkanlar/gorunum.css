@@ -1,0 +1,94 @@
+.dukkan-araci { --surface: var(--night-surface, white); }
+.dukkan-araci h1 { margin: 4px 0 0; font-size: clamp(1.75rem, 4vw, 2.5rem); }
+.dukkan-araci h2 { margin: 0 0 14px; font-size: 1.45rem; }
+
+.dukkan-araci button, .dukkan-araci input, .dukkan-araci select, .dukkan-araci .shop-list a {
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, var(--ink));
+  border-radius: 4px;
+  color: var(--ink);
+  padding: 8px 12px;
+}
+.dukkan-araci button, .dukkan-araci .shop-list a { font-weight: 600; }
+.dukkan-araci button:hover, .dukkan-araci .shop-list a:hover {
+  border-color: var(--red);
+  background: color-mix(in srgb, var(--surface) 94%, var(--red));
+  color: var(--red);
+}
+.dukkan-araci button[aria-pressed=true], .dukkan-araci .primary {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--paper);
+}
+.dukkan-araci button[aria-pressed=true]:hover, .dukkan-araci .primary:hover { filter: brightness(.92); }
+.dukkan-araci :where(a, button, input, select):focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.dukkan-araci .shop-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.dukkan-araci .shop-list a { display: flex; align-items: center; padding: 16px; }
+.dukkan-araci .layout { display: grid; grid-template-columns: 2fr 1fr; gap: 22px; margin-bottom: 20px; }
+.dukkan-araci section { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 4px; }
+.dukkan-araci aside section + section { margin-top: 16px; }
+.dukkan-araci .tier { display: grid; grid-template-columns: 1fr 115px; align-items: center; border-top: 1px solid var(--line); padding: 13px 0; gap: 4px 12px; }
+.dukkan-araci .tier label { font-weight: 600; }
+.dukkan-araci .tier small { grid-column: 1 / -1; }
+.dukkan-araci .tier small, .dukkan-araci .summary { color: color-mix(in srgb, var(--muted) 75%, var(--ink)); }
+.dukkan-araci .choices, .dukkan-araci .field { display: flex; gap: 7px; }
+.dukkan-araci .choices { flex-wrap: wrap; }
+.dukkan-araci .field input, .dukkan-araci .field select { min-width: 0; flex: 1; }
+.dukkan-araci .manual label { display: block; margin: 10px 0 3px; }
+.dukkan-araci .primary { padding: 10px 23px; }
+.dukkan-araci #result { margin-top: 20px; }
+.dukkan-araci .scroll { overflow: auto; }
+.dukkan-araci table { width: 100%; border-collapse: collapse; }
+.dukkan-araci td, .dukkan-araci th { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); }
+.dukkan-araci th { background: var(--paper); }
+.dukkan-araci #error { color: var(--red); }
+@media (max-width: 720px) {
+.dukkan-araci section { padding: 16px; }
+.dukkan-araci .layout { grid-template-columns: 1fr; }
+.dukkan-araci .tier { grid-template-columns: 1fr 90px; }
+}
+@media (max-width: 540px) {
+.dukkan-araci .shop-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dukkan-araci .shop-list a { padding: 12px; overflow-wrap: anywhere; }
+}
+
+.dukkan-araci h1 { margin: 0 0 24px; }
+.dukkan-araci .dukkan-geri { margin: 0 0 12px; }
+.dukkan-araci .dukkan-ayarlar,.dukkan-araci .dukkan-katalog-filtre { display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 14px; }
+.dukkan-araci .dukkan-ayarlar label,.dukkan-araci .dukkan-katalog-filtre label { display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:0.94rem;min-width:0; }
+.dukkan-araci .dukkan-ayarlar input,.dukkan-araci .dukkan-ayarlar select,.dukkan-araci .dukkan-katalog-filtre input,.dukkan-araci .dukkan-katalog-filtre select { width:100%;box-sizing:border-box;min-width:0; }
+.dukkan-araci .dukkan-gorunum { margin: 18px 0; }
+.dukkan-araci .dukkan-bilgi { font-size:.9rem;color:var(--muted); }
+.dukkan-araci #catalog-panel td:not(:first-child),.dukkan-araci #catalog-panel th:not(:first-child) { white-space:nowrap; }
+.dukkan-araci #catalog-panel td:first-child { min-width:140px; }
+.dukkan-araci button:disabled { opacity:.6;cursor:default; }
+.dukkan-araci [hidden] { display:none !important; }
+
+.dukkan-araci th .dukkan-sirala { display:flex;align-items:center;gap:6px;width:100%;font:inherit;font-weight:600;text-align:left;background:transparent;border:0;border-radius:2px;padding:2px 0;white-space:nowrap; }
+.dukkan-araci th .dukkan-sirala:hover { background:transparent;color:var(--red); }
+.dukkan-araci .dukkan-sira-simgesi { font-size:.8em;color:var(--muted); }
+.dukkan-araci th[aria-sort] .dukkan-sira-simgesi { color:var(--red); }
+
+.dukkan-araci table a.magic-item-name:hover, .dukkan-araci table a.magic-item-name:focus-visible { text-decoration:underline; text-underline-offset:3px; }
+
+.han-araci .han-menu-tablolari { display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start; }
+.han-araci .han-menu-tablolari h3 { margin:0 0 10px; }
+.han-araci .han-menu-tablolari th:last-child,.han-araci .han-menu-tablolari td:last-child { white-space:nowrap;text-align:right; }
+.han-araci .han-sahip-dugme { margin-top:14px; }
+
+.firin-araci .han-menu-tablolari { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:720px){.firin-araci .han-menu-tablolari {grid-template-columns:1fr;}}
+
+/* Han konaklama tablosunun doğal yüksekliğine kayarak açılması. */
+.han-araci #han-konaklama-baslik { margin:0; }
+.han-araci #han-konaklama-dugme { display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;font:inherit;font-weight:inherit; }
+.han-araci #han-konaklama-dugme:hover { color:var(--red);background:transparent; }
+.han-araci .han-konaklama-simge { display:block;width:.55em;height:.55em;flex:none;margin-right:4px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(225deg);transition:transform .25s ease; }
+.han-araci #han-konaklama-dugme[aria-expanded=false] .han-konaklama-simge { transform:rotate(45deg); }
+.han-araci #han-konaklama-icerik { display:grid;grid-template-rows:1fr;transition:grid-template-rows .28s ease,visibility 0s; }
+.han-araci #han-konaklama-icerik.kapali { grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .28s ease,visibility 0s .28s; }
+.han-araci .han-konaklama-ic { min-height:0;overflow:hidden; }
+.han-araci .han-konaklama-ic > .scroll { padding-top:14px; }
+@media (prefers-reduced-motion: reduce) {
+  .han-araci #han-konaklama-icerik,.han-araci #han-konaklama-icerik.kapali,.han-araci .han-konaklama-simge { transition:none; }
+}

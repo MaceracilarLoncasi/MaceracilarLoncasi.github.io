@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/ahlaki-yonelim/</loc>
@@ -35,6 +36,90 @@
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/ahlaki-yonelim/yonelimsiz/</loc>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/buyu-kitabi-ureticisi/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dovus-karsilasmasi-olusturucu/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/ahir/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/demirci/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/derici/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/firin/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/genel-magaza/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/han-taverna/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/kutuphane/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/kuyumcu/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/maceracilar-dukkani/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/pazar-mallari/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/simyaci-iksir-dukkani/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/supheli-yasa-disi-mallar/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/tapinak/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/terzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/dukkanlar/yayci-okcu/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/isim-olusturma/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/odk-ureticisi/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/araclar/zaman-ve-mesafe-hesaplayici/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/buyu/</loc>
@@ -3622,6 +3707,7 @@
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/abolet/</loc>
@@ -4254,6 +4340,10 @@
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/kadim-mavi-ejderha/</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/kadim-pirinc-ejderha/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/kadim-siyah-ejderha/</loc>
@@ -4893,7 +4983,7 @@
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/yetiskin-pirinc-ejderha/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://maceracilarloncasi.github.io/kilavuz/varliklar/yetiskin-siyah-ejderha/</loc>
