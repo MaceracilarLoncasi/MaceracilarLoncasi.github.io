@@ -2,10 +2,50 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=/kilavuz/">
-  <title>D&D Türkçe Kılavuz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maceracılar</title>
+  <meta name="description" content="Maceracılar Evreni ve D&D Türkçe Kılavuz.">
+  <link rel="canonical" href="https://maceracilar.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Maceracılar">
+  <meta property="og:description" content="Maceracılar Evreni ve D&D Türkçe Kılavuz.">
+  <meta property="og:url" content="https://maceracilar.com/">
+  <meta property="og:image" content="https://maceracilar.com/anasayfa/gorseller/Logo2024.webp">
+  <meta name="theme-color" content="#210d16">
+  <link rel="icon" type="image/webp" href="/anasayfa/gorseller/Logo2024.webp">
+  <link rel="preload" as="font" type="font/woff2" href="/anasayfa/yazi-tipleri/SourceSerif4-Bold.woff2" crossorigin>
+  <link rel="stylesheet" href="/anasayfa/anasayfa.css">
+  <script src="/anasayfa/anasayfa.js" defer></script>
 </head>
 <body>
-  <a href="/kilavuz/">D&D Türkçe Kılavuz’u aç</a>
+  <main class="portal" aria-label="Maceracılar">
+    <h1 class="visually-hidden">Maceracılar</h1>
+    <header class="portal-brand">
+      <img src="/anasayfa/gorseller/Logo2024.webp" alt="Maceracılar logosu" width="1080" height="1080" decoding="async">
+    </header>
+
+    <section class="portal-panel portal-panel--universe" aria-labelledby="evren-title">
+      <img class="portal-art portal-art--universe" src="/anasayfa/gorseller/MLEvren.webp"
+        srcset="/anasayfa/gorseller/MLEvren-mobil.webp 960w, /anasayfa/gorseller/MLEvren.webp 1843w"
+        sizes="(max-width: 767px) 100vw, (orientation: portrait) 100vw, 50vw"
+        alt="" width="1843" height="2048" fetchpriority="high" decoding="async">
+      <div class="portal-content">
+        <h2 id="evren-title">MACERACILAR EVRENİ</h2>
+        <span class="portal-button portal-button--pending">YAKINDA</span>
+      </div>
+    </section>
+
+    <a class="portal-panel portal-panel--guide" href="/kilavuz/" aria-labelledby="guide-title" aria-describedby="guide-action">
+      <img class="portal-art portal-art--guide" src="/anasayfa/gorseller/TRKilavuz.webp"
+        srcset="/anasayfa/gorseller/TRKilavuz-mobil.webp 960w, /anasayfa/gorseller/TRKilavuz.webp 1843w"
+        sizes="(max-width: 767px) 100vw, (orientation: portrait) 100vw, 43vw"
+        alt="" width="1843" height="2048" decoding="async">
+      <div class="portal-content">
+        <h2 id="guide-title">TÜRKÇE KILAVUZ</h2>
+        <span class="portal-button portal-button--enter" id="guide-action">GİR</span>
+      </div>
+    </a>
+  </main>
 </body>
 </html>

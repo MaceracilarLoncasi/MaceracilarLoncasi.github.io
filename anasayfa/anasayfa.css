@@ -1,0 +1,271 @@
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('yazi-tipleri/SourceSerif4-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('yazi-tipleri/SourceSerif4-Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --altin: #fbda8c;
+  --krem: #fff1d6;
+  --bordo: #500d19;
+  --kagit: #fbf9f5;
+  --kagit-sicak: #f6e8d6;
+  --koyu: #210d16;
+  --gecis: 280ms ease-out;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--koyu);
+  font-family: 'Source Serif 4', Georgia, serif;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.portal {
+  isolation: isolate;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  height: 100vh;
+  height: 100svh;
+  min-height: 390px;
+}
+/* Çizginin merkezi tam %50; logo dosyasının kılıç ekseni 544/1080. */
+.portal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: var(--altin);
+  transform: translateX(-50%);
+  z-index: 3;
+  pointer-events: none;
+}
+.portal-brand {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+.portal-brand img {
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  width: clamp(116px, 12.083333vw, 232px);
+  height: auto;
+  display: block;
+  transform: translateX(-50.37037037%);
+}
+.portal-panel {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  isolation: isolate;
+  overflow: hidden;
+  text-decoration: none;
+}
+.portal-panel--universe { background: var(--koyu); color: var(--krem); }
+.portal-panel--guide { background: var(--kagit); color: var(--bordo); }
+.portal-art {
+  position: absolute;
+  display: block;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
+}
+.portal-art--universe {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.portal-art--guide {
+  top: -3.24074vh;
+  top: -3.24074svh;
+  left: 54.0625%;
+  width: min(85.208333%, 75.74074vh);
+  width: min(85.208333%, 75.74074svh);
+  height: auto;
+  transform: translateX(-50%) scale(1);
+  transform-origin: center;
+  transition: transform var(--gecis);
+}
+.portal-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.portal-panel--universe::before {
+  background: linear-gradient(to bottom,
+    rgb(33 13 22 / 6%) 0%,
+    rgb(33 13 22 / 4%) 48%,
+    rgb(33 13 22 / 30%) 67%,
+    rgb(33 13 22 / 90%) 82%,
+    var(--koyu) 100%);
+}
+.portal-panel--guide::before {
+  background: linear-gradient(to bottom,
+    rgb(251 249 245 / 0%) 0%,
+    rgb(251 249 245 / 0%) 52%,
+    rgb(251 249 245 / 15%) 68%,
+    rgb(246 232 214 / 96%) 80%,
+    var(--kagit-sicak) 100%);
+}
+.portal-content {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 3.75%;
+  bottom: max(22px, 3.518519vh);
+  bottom: max(22px, 3.518519svh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  text-align: center;
+}
+.portal-content h2 {
+  font-size: clamp(28px, 3.958333vw, 76px);
+  font-weight: 700;
+  line-height: 1.30;
+  margin: 0;
+  text-wrap: balance;
+}
+.portal-button {
+  display: grid;
+  place-items: center;
+  width: clamp(150px, 14.791667vw, 284px);
+  height: clamp(46px, 5.74074vh, 62px);
+  border: 2.5px solid currentColor;
+  border-radius: 12px;
+  font-size: clamp(18px, 1.5625vw, 30px);
+  font-weight: 600;
+  line-height: 1;
+  transition: color var(--gecis), background-color var(--gecis), border-color var(--gecis);
+}
+.portal-button--pending {
+  color: var(--krem);
+  border-color: var(--altin);
+  background-color: rgb(41 14 24 / 46%);
+}
+.portal-button--enter {
+  color: var(--bordo);
+  background-color: rgb(246 232 214 / 60%);
+}
+.portal-panel--guide:focus-visible {
+  outline: 3px solid var(--bordo);
+  outline-offset: -6px;
+}
+.portal-panel--guide:focus-visible .portal-button--enter {
+  background-color: var(--bordo);
+  color: var(--krem);
+  border-color: var(--bordo);
+}
+@media (hover: hover) and (pointer: fine) {
+  .portal-panel--guide:hover .portal-art--guide,
+  .portal-panel--guide:focus-visible .portal-art--guide {
+    transform: translateX(-50%) scale(1.035);
+  }
+  .portal-panel--guide:hover .portal-button--enter {
+    background-color: var(--bordo);
+    color: var(--krem);
+    border-color: var(--bordo);
+  }
+}
+/* Mobilde aynı kimlik: üstte logo, altında eşit iki bölüm. */
+@media (max-width: 767px), (orientation: portrait) {
+  .portal {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 86px repeat(2, minmax(0, 1fr));
+    min-height: 640px;
+  }
+  .portal::before { display: none; }
+  .portal-brand {
+    position: relative;
+    inset: auto;
+    height: 86px;
+    background: var(--koyu);
+    pointer-events: auto;
+  }
+  .portal-brand img {
+    top: 50%;
+    width: 76px;
+    transform: translate(-50.37037037%, -50%);
+  }
+  .portal-panel--universe::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--altin);
+    z-index: 3;
+    pointer-events: none;
+  }
+  .portal-art--guide {
+    top: -38px;
+    left: 50%;
+    width: min(calc(100% - 36px), 620px);
+  }
+  .portal-panel--guide::before {
+    background: linear-gradient(to bottom,
+      rgb(251 249 245 / 0%) 0%,
+      rgb(251 249 245 / 0%) 37%,
+      rgb(249 242 232 / 25%) 47%,
+      rgb(246 232 214 / 98%) 60%,
+      var(--kagit-sicak) 65%,
+      var(--kagit-sicak) 100%);
+  }
+  .portal-content { inset-inline: 14px; bottom: 12px; gap: 8px; }
+  .portal-content h2 { font-size: clamp(22px, 8.205128vw, 32px); line-height: 1.25; }
+  .portal-button {
+    width: 190px;
+    height: 44px;
+    border-width: 1.5px;
+    border-radius: 8px;
+    font-size: 19px;
+  }
+}
+/* Kılavuza girerken kısa, müdahalesiz bir renk geçişi. */
+html::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: var(--kagit);
+  opacity: 0;
+  z-index: 20;
+  pointer-events: none;
+  transition: opacity 180ms ease-in;
+}
+html.portal-leaving::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .portal-art--guide, .portal-button, html::after { transition: none; }
+  .portal-panel--guide:hover .portal-art--guide,
+  .portal-panel--guide:focus-visible .portal-art--guide {
+    transform: translateX(-50%);
+  }
+}
